@@ -137,7 +137,7 @@ module "frontend" {
 
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
-  version = "6.7.3"
+  version = "6.9.0"
 
   name = local.name
   cidr = local.vpc_cidr
@@ -360,7 +360,7 @@ module "efs" {
 
 module "ecs" {
   source  = "terraform-aws-modules/ecs/aws"
-  version = "7.6.1"
+  version = "7.7.0"
 
   cluster_name = local.name
 
